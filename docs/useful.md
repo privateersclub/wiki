@@ -74,9 +74,10 @@ For the rest, visit [LRepacks](https://lrepacks.net) or
 - [Tor Browser](https://www.torproject.org) - Private web browser that routes
   Internet traffic through a decentralized network of volunteer-operated
   servers, making you hard to trace.
-- [Achievement Watcher](https://xan105.github.io/Achievement-Watcher) -
-  Achievement file parser with auto-screenshot, playtime tracking, and real-time
-  notification
+- [Achievement Watcher Next](https://shirowwww.github.io/Achievement-Watcher-Next/) -
+  Maintained successor of Achievement Watcher (archived): achievements and
+  playtime from Steam emulators (Goldberg, GBE, CODEX, Uplay R2) and Steam, GOG,
+  Epic, Ubisoft, with unlock popups and an in-game overlay. Windows and Linux
 - [Achievement Watchdog](https://github.com/50t0r25/achievement-watchdog) - Achievement Watcher for Goldberg Emulator games, doesn't need a Steam API key
 - [Playnite](https://playnite.link) - Open-source video game library manager
 - [Hydra](https://github.com/hydralauncher/hydra) - A store (similar to Steam!) where you can download cracked games!
