@@ -74,7 +74,7 @@ For the rest, visit [LRepacks](https://lrepacks.net) or
 - [Tor Browser](https://www.torproject.org) - Private web browser that routes
   Internet traffic through a decentralized network of volunteer-operated
   servers, making you hard to trace.
-- [Achievement Watcher Next](https://shirowwww.github.io/Achievement-Watcher-Next/) -
+- [Achievement Watcher Next](https://shirowwww.github.io/Achievement-Watcher-Next) -
   Maintained successor of Achievement Watcher (archived): achievements and
   playtime from Steam emulators (Goldberg, GBE, CODEX, Uplay R2) and Steam, GOG,
   Epic, Ubisoft, with unlock popups and an in-game overlay. Windows and Linux

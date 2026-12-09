@@ -72,9 +72,10 @@ sau [CRACKSurl](https://cracksurl.com).
 - [Tor Browser](https://www.torproject.org) - Browser web privat care direcționează traficul de internet
   printr-o rețea descentralizată de servere operate de voluntari,
   ceea ce face dificilă depistarea ta.
-- [Achievement Watcher](https://xan105.github.io/Achievement-Watcher) -
-  Analiza fișierelor de realizări cu captură de ecran automată, urmărirea timpului de joc și
-  notificare în timp real
+- [Achievement Watcher Next](https://shirowwww.github.io/Achievement-Watcher-Next) -
+  Succesorul lui Achievement Watcher (arhivat): realizări și timp de joc pentru
+  emulatoarele Steam (Goldberg, GBE, CODEX, Uplay R2) și pentru Steam, GOG,
+  Epic și Ubisoft, cu ferestre pop-up de deblocare și o suprapunere în joc. Windows și Linux
 - [Achievement Watchdog](https://github.com/50t0r25/achievement-watchdog) - Observator de realizări pentru jocurile din Emulatorul Goldberg, nu necesită cheie de API pentru Steam
 - [Playnite](https://playnite.link) - Open source manager de bibliotecă de jocuri
 - [Hydra](https://github.com/hydralauncher/hydra) - Un magazin (similar cu Steam!) unde poți instala jocuri piratate!

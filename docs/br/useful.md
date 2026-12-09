@@ -66,9 +66,10 @@ Para o resto, visite o [LRepacks](https://lrepacks.net) ou
 - [Thorium](https://thorium.rocks) - Navegador leve e focado em privacidade e segurança baseado no Chromium.
 - [Tor Browser](https://www.torproject.org) - Navegador web privado que roteia o tráfego da Internet por uma rede
   descentralizada de servidores operados por voluntários, dificultando te rastrear.
-- [Achievement Watcher](https://xan105.github.io/Achievement-Watcher) - Analisador de arquivos de
-  conquistas com capturas de tela automáticas, rastreamento de tempo de jogo e notificações em tempo
-  real
+- [Achievement Watcher Next](https://shirowwww.github.io/Achievement-Watcher-Next) -
+  Sucessor do Achievement Watcher (arquivado): conquistas e tempo de jogo de
+  emuladores da Steam (Goldberg, GBE, CODEX, Uplay R2) e da Steam, GOG,
+  Epic e Ubisoft com janelas pop-up de desbloqueio e uma sobreposição no jogo. Windows e Linux
 - [Achievement Watchdog](https://github.com/50t0r25/achievement-watchdog) - Monitorador de conquistas para jogos com o Goldberg Emulator, não exige uma chave API da Steam
 - [Playnite](https://playnite.link) - Gerenciador de biblioteca de jogos de código aberto
 - [Hydra](https://github.com/hydralauncher/hydra) - Uma loja (similar à Steam) onde você pode baixar jogos crackeados!
