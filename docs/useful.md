@@ -134,6 +134,7 @@ game is cracked!
 - [PreDB.de](https://predb.de/section/GAMES)
 - [srrDB](https://www.srrdb.com/browse/category:pc/1)
 - [PreDB.pw](https://predb.pw)
+- [NGP.re](https://ngp.re/)
 - [r/CrackWatch](https://www.reddit.com/r/CrackWatch)
 - [r/RepackWatchers](https://www.reddit.com/r/RepackWatchers) - Repacks only
 - [r/RepackWorld](https://www.reddit.com/r/RepackWorld) - Repacks only /
